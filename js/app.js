@@ -198,7 +198,7 @@
       : (item['dc:creator'] || '著者情報なし');
     const publisher = item['dc:publisher'] || '出版者情報なし';
     const pubDate = item['prism:publicationDate'] || '';
-    const cirLink = item.link?.['@id'] || item['@id'] || `https://cir.nii.ac.jp/all?q=${encodeURIComponent(cleanIsbn)}`;
+    const cirLink = item.link?.['@id'] || item['@id'] || `https://cir.nii.ac.jp/all?isbn=${encodeURIComponent(cleanIsbn)}`;
 
     // NCID search
     let ncid = null;
