@@ -166,7 +166,7 @@
   async function fetchCiNiiResearch(isbn, proxyUrl) {
     const cleanIsbn = normalizeIsbn(isbn);
     const baseUrl = (proxyUrl || DEFAULT_CINII_PROXY).replace(/\/+$/, '');
-    const requestUrl = `${baseUrl}/?isbn=${encodeURIComponent(cleanIsbn)}`;
+    const requestUrl = `${baseUrl}/?q=${encodeURIComponent(cleanIsbn)}`;
     let res;
     try {
       res = await fetch(requestUrl);
